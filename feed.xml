@@ -7,9 +7,16 @@
     <description>Latest notices from the Ahsanullah University of Science and Technology notice board.</description>
     <language>en-US</language>
     <copyright>Ahsanullah University of Science and Technology</copyright>
-    <lastBuildDate>Tue, 24 Nov 2026 19:09:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:34:38 +0000</lastBuildDate>
     <generator>Python RSS Generator Script</generator>
-    <version>1.0.20261124.190902</version>
+    <version>1.0.20261130.203438</version>
+    <item>
+      <title>Reception and Orientation Program for newly admitted student...</title>
+      <link>https://aust.edu/notice/3506</link>
+      <description>The Reception and Orientation Program fo...Read More</description>
+      <pubDate>Sun, 29 Nov 2026 20:34:38 +0000</pubDate>
+      <guid isPermaLink="true">https://aust.edu/notice/3506</guid>
+    </item>
     <item>
       <title>Office Order regarding Social Media Coordinators</title>
       <link>https://aust.edu/notice/3503</link>
@@ -352,13 +359,6 @@
       <description>....Read More</description>
       <pubDate>Thu, 17 Sep 2026 17:08:12 +0000</pubDate>
       <guid isPermaLink="true">https://aust.edu/notice/3425</guid>
-    </item>
-    <item>
-      <title>Schedule of Semester Final Examinations: Fall 2025</title>
-      <link>https://aust.edu/notice/3424</link>
-      <description>It is hereby notified for information of...Read More</description>
-      <pubDate>Wed, 16 Sep 2026 17:08:12 +0000</pubDate>
-      <guid isPermaLink="true">https://aust.edu/notice/3424</guid>
     </item>
   </channel>
 </rss>
