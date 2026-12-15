@@ -7,9 +7,16 @@
     <description>Latest notices from the Ahsanullah University of Science and Technology notice board.</description>
     <language>en-US</language>
     <copyright>Ahsanullah University of Science and Technology</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 05:57:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:08:25 +0000</lastBuildDate>
     <generator>Python RSS Generator Script</generator>
-    <version>1.0.20261214.055743</version>
+    <version>1.0.20261215.040825</version>
+    <item>
+      <title>NOTICE (Participation of Guests in the Dinner Party)</title>
+      <link>https://aust.edu/notice/3523</link>
+      <description>On the occasion of the 13th Convocation ...Read More</description>
+      <pubDate>Mon, 14 Dec 2026 04:08:25 +0000</pubDate>
+      <guid isPermaLink="true">https://aust.edu/notice/3523</guid>
+    </item>
     <item>
       <title>বিজ্ঞপ্তি (মহান বিজয় দিবস উপলক্ষে আলোচনা সভা)</title>
       <link>https://aust.edu/notice/3522</link>
@@ -352,13 +359,6 @@
       <description>Prof. Dr. Md. Ashraful Hoque, Vice-Chanc...Read More</description>
       <pubDate>Thu, 08 Oct 2026 17:08:12 +0000</pubDate>
       <guid isPermaLink="true">https://aust.edu/notice/3446</guid>
-    </item>
-    <item>
-      <title>Semester Final Examination Routine: Fall2025 (MS in Mathemat...</title>
-      <link>https://aust.edu/notice/3444</link>
-      <description>....Read More</description>
-      <pubDate>Mon, 05 Oct 2026 17:08:12 +0000</pubDate>
-      <guid isPermaLink="true">https://aust.edu/notice/3444</guid>
     </item>
   </channel>
 </rss>
