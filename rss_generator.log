@@ -197512,3 +197512,124 @@
 2026-12-18 14:28:44,387 - INFO - No new notices found based on GUID comparison with the existing feed.
 2026-12-18 14:28:44,387 - INFO - RSS feed generation skipped.
 2026-12-18 14:28:44,387 - INFO - Process finished. Duration: 0:00:01.587650
+2026-12-18 20:11:44,470 - INFO - Starting AUST notice scraping process...
+2026-12-18 20:11:44,470 - INFO - Local time: 2026-12-18 20:11:44  (Timezone Offset: UTC+06:00)
+2026-12-18 20:11:44,470 - INFO - Fetching notices from https://aust.edu/notice
+2026-12-18 20:11:45,902 - INFO - Successfully fetched page. Status code: 200
+2026-12-18 20:11:45,902 - INFO - Parsing HTML content using lxml...
+2026-12-18 20:11:45,926 - INFO - Looking for notice elements using selector: 'div.card-info'
+2026-12-18 20:11:46,007 - INFO - Found 36 potential notice elements.
+2026-12-18 20:11:46,007 - INFO -   Assembled date string: 'Dec 17 2026' for title 'Notice regarding suspension of academic activities'
+2026-12-18 20:11:46,015 - INFO -     Successfully parsed date with local BD time: 2026-12-16 20:11:46+00:00
+2026-12-18 20:11:46,015 - INFO -   -> Found notice: Title='Notice regarding suspension of academic activities', Link='https://aust.edu/notice/3536', Date='2026-12-16 20:11:46+00:00', GUID='https://aust.edu/notice/3536'
+2026-12-18 20:11:46,015 - INFO -   Assembled date string: 'Dec 15 2026' for title 'INSTRUCTIONS FOR THE GRADUATES AND FACULTIES - 13th CONVOCAT...'
+2026-12-18 20:11:46,015 - INFO -     Successfully parsed date with local BD time: 2026-12-14 20:11:46+00:00
+2026-12-18 20:11:46,015 - INFO -   -> Found notice: Title='INSTRUCTIONS FOR THE GRADUATES AND FACULTIES - 13th CONVOCAT...', Link='https://aust.edu/notice/3525', Date='2026-12-14 20:11:46+00:00', GUID='https://aust.edu/notice/3525'
+2026-12-18 20:11:46,016 - INFO -   Assembled date string: 'Dec 14 2026' for title 'NOTICE (Participation of Guests in the Dinner Party)'
+2026-12-18 20:11:46,016 - INFO -     Successfully parsed date with local BD time: 2026-12-13 20:11:46+00:00
+2026-12-18 20:11:46,016 - INFO -   -> Found notice: Title='NOTICE (Participation of Guests in the Dinner Party)', Link='https://aust.edu/notice/3523', Date='2026-12-13 20:11:46+00:00', GUID='https://aust.edu/notice/3523'
+2026-12-18 20:11:46,016 - INFO -   Assembled date string: 'Dec 13 2026' for title 'বিজ্ঞপ্তি (মহান বিজয় দিবস উপলক্ষে আলোচনা সভা)'
+2026-12-18 20:11:46,016 - INFO -     Successfully parsed date with local BD time: 2026-12-12 20:11:46+00:00
+2026-12-18 20:11:46,016 - INFO -   -> Found notice: Title='বিজ্ঞপ্তি (মহান বিজয় দিবস উপলক্ষে আলোচনা সভা)', Link='https://aust.edu/notice/3522', Date='2026-12-12 20:11:46+00:00', GUID='https://aust.edu/notice/3522'
+2026-12-18 20:11:46,017 - INFO -   Assembled date string: 'Dec 13 2026' for title 'Notification (Victory Day)'
+2026-12-18 20:11:46,017 - INFO -     Successfully parsed date with local BD time: 2026-12-12 20:11:46+00:00
+2026-12-18 20:11:46,017 - INFO -   -> Found notice: Title='Notification (Victory Day)', Link='https://aust.edu/notice/3521', Date='2026-12-12 20:11:46+00:00', GUID='https://aust.edu/notice/3521'
+2026-12-18 20:11:46,017 - INFO -   Assembled date string: 'Dec 13 2026' for title 'University will remain open on 19 December (Saturday) 2026 t...'
+2026-12-18 20:11:46,017 - INFO -     Successfully parsed date with local BD time: 2026-12-12 20:11:46+00:00
+2026-12-18 20:11:46,017 - INFO -   -> Found notice: Title='University will remain open on 19 December (Saturday) 2026 t...', Link='https://aust.edu/notice/3520', Date='2026-12-12 20:11:46+00:00', GUID='https://aust.edu/notice/3520'
+2026-12-18 20:11:46,017 - INFO -   Assembled date string: 'Dec 13 2026' for title 'Victory Day Essay Writing Comptetion 2026'
+2026-12-18 20:11:46,017 - INFO -     Successfully parsed date with local BD time: 2026-12-12 20:11:46+00:00
+2026-12-18 20:11:46,017 - INFO -   -> Found notice: Title='Victory Day Essay Writing Comptetion 2026', Link='https://aust.edu/notice/3519', Date='2026-12-12 20:11:46+00:00', GUID='https://aust.edu/notice/3519'
+2026-12-18 20:11:46,018 - INFO -   Assembled date string: 'Dec 07 2026' for title 'Graduate Notification: Bachelor of Business Administration,...'
+2026-12-18 20:11:46,018 - INFO -     Successfully parsed date with local BD time: 2026-12-06 20:11:46+00:00
+2026-12-18 20:11:46,018 - INFO -   -> Found notice: Title='Graduate Notification: Bachelor of Business Administration,...', Link='https://aust.edu/notice/3513', Date='2026-12-06 20:11:46+00:00', GUID='https://aust.edu/notice/3513'
+2026-12-18 20:11:46,018 - INFO -   Assembled date string: 'Nov 30 2026' for title 'Reception and Orientation Program for newly admitted student...'
+2026-12-18 20:11:46,018 - INFO -     Successfully parsed date with local BD time: 2026-11-29 20:11:46+00:00
+2026-12-18 20:11:46,018 - INFO -   -> Found notice: Title='Reception and Orientation Program for newly admitted student...', Link='https://aust.edu/notice/3506', Date='2026-11-29 20:11:46+00:00', GUID='https://aust.edu/notice/3506'
+2026-12-18 20:11:46,018 - INFO -   Assembled date string: 'Nov 24 2026' for title 'Office Order regarding Social Media Coordinators'
+2026-12-18 20:11:46,018 - INFO -     Successfully parsed date with local BD time: 2026-11-23 20:11:46+00:00
+2026-12-18 20:11:46,018 - INFO -   -> Found notice: Title='Office Order regarding Social Media Coordinators', Link='https://aust.edu/notice/3503', Date='2026-11-23 20:11:46+00:00', GUID='https://aust.edu/notice/3503'
+2026-12-18 20:11:46,019 - INFO -   Assembled date string: 'Nov 23 2026' for title 'Research Assistant for AUST Internal Research Project'
+2026-12-18 20:11:46,019 - INFO -     Successfully parsed date with local BD time: 2026-11-22 20:11:46+00:00
+2026-12-18 20:11:46,019 - INFO -   -> Found notice: Title='Research Assistant for AUST Internal Research Project', Link='https://aust.edu/notice/3501', Date='2026-11-22 20:11:46+00:00', GUID='https://aust.edu/notice/3501'
+2026-12-18 20:11:46,019 - INFO -   Assembled date string: 'Nov 22 2026' for title 'Academic Calendar (Spring 2026 Semester)'
+2026-12-18 20:11:46,019 - INFO -     Successfully parsed date with local BD time: 2026-11-21 20:11:46+00:00
+2026-12-18 20:11:46,019 - INFO -   -> Found notice: Title='Academic Calendar (Spring 2026 Semester)', Link='https://aust.edu/notice/3498', Date='2026-11-21 20:11:46+00:00', GUID='https://aust.edu/notice/3498'
+2026-12-18 20:11:46,019 - INFO -   Assembled date string: 'Nov 22 2026' for title 'Office Order - Holidays List For 2027'
+2026-12-18 20:11:46,019 - INFO -     Successfully parsed date with local BD time: 2026-11-21 20:11:46+00:00
+2026-12-18 20:11:46,019 - INFO -   -> Found notice: Title='Office Order - Holidays List For 2027', Link='https://aust.edu/notice/3497', Date='2026-11-21 20:11:46+00:00', GUID='https://aust.edu/notice/3497'
+2026-12-18 20:11:46,020 - INFO -   Assembled date string: 'Nov 18 2026' for title 'Graduate Notification: Bachelor of Science in Mechanical Eng...'
+2026-12-18 20:11:46,020 - INFO -     Successfully parsed date with local BD time: 2026-11-17 20:11:46+00:00
+2026-12-18 20:11:46,020 - INFO -   -> Found notice: Title='Graduate Notification: Bachelor of Science in Mechanical Eng...', Link='https://aust.edu/notice/3496', Date='2026-11-17 20:11:46+00:00', GUID='https://aust.edu/notice/3496'
+2026-12-18 20:11:46,020 - INFO -   Assembled date string: 'Nov 18 2026' for title 'Graduate Notification: Bachelor of Science in Mechanical Eng...'
+2026-12-18 20:11:46,020 - INFO -     Successfully parsed date with local BD time: 2026-11-17 20:11:46+00:00
+2026-12-18 20:11:46,020 - INFO -   -> Found notice: Title='Graduate Notification: Bachelor of Science in Mechanical Eng...', Link='https://aust.edu/notice/3495', Date='2026-11-17 20:11:46+00:00', GUID='https://aust.edu/notice/3495'
+2026-12-18 20:11:46,020 - INFO -   Assembled date string: 'Nov 18 2026' for title 'Ad hoc Faculty Search'
+2026-12-18 20:11:46,020 - INFO -     Successfully parsed date with local BD time: 2026-11-17 20:11:46+00:00
+2026-12-18 20:11:46,020 - INFO -   -> Found notice: Title='Ad hoc Faculty Search', Link='https://aust.edu/notice/3494', Date='2026-11-17 20:11:46+00:00', GUID='https://aust.edu/notice/3494'
+2026-12-18 20:11:46,020 - INFO -   Assembled date string: 'Nov 18 2026' for title 'Vacancy Announcement for Research Assistant (RA)'
+2026-12-18 20:11:46,021 - INFO -     Successfully parsed date with local BD time: 2026-11-17 20:11:46+00:00
+2026-12-18 20:11:46,021 - INFO -   -> Found notice: Title='Vacancy Announcement for Research Assistant (RA)', Link='https://aust.edu/notice/3493', Date='2026-11-17 20:11:46+00:00', GUID='https://aust.edu/notice/3493'
+2026-12-18 20:11:46,021 - INFO -   Assembled date string: 'Nov 17 2026' for title 'Graduate Notification: Bachelor of Science in Textile Engine...'
+2026-12-18 20:11:46,021 - INFO -     Successfully parsed date with local BD time: 2026-11-16 20:11:46+00:00
+2026-12-18 20:11:46,021 - INFO -   -> Found notice: Title='Graduate Notification: Bachelor of Science in Textile Engine...', Link='https://aust.edu/notice/3492', Date='2026-11-16 20:11:46+00:00', GUID='https://aust.edu/notice/3492'
+2026-12-18 20:11:46,021 - INFO -   Assembled date string: 'Nov 15 2026' for title 'Mashiur Rahman and Amina Rahman Scholarship'
+2026-12-18 20:11:46,021 - INFO -     Successfully parsed date with local BD time: 2026-11-14 20:11:46+00:00
+2026-12-18 20:11:46,021 - INFO -   -> Found notice: Title='Mashiur Rahman and Amina Rahman Scholarship', Link='https://aust.edu/notice/3489', Date='2026-11-14 20:11:46+00:00', GUID='https://aust.edu/notice/3489'
+2026-12-18 20:11:46,021 - INFO -   Assembled date string: 'Nov 15 2026' for title 'Apply for Original Certificate through IUMS and Manual for t...'
+2026-12-18 20:11:46,021 - INFO -     Successfully parsed date with local BD time: 2026-11-14 20:11:46+00:00
+2026-12-18 20:11:46,022 - INFO -   -> Found notice: Title='Apply for Original Certificate through IUMS and Manual for t...', Link='https://aust.edu/notice/3488', Date='2026-11-14 20:11:46+00:00', GUID='https://aust.edu/notice/3488'
+2026-12-18 20:11:46,022 - INFO -   Assembled date string: 'Nov 09 2026' for title 'TENDER INVITATION'
+2026-12-18 20:11:46,022 - INFO -     Successfully parsed date with local BD time: 2026-11-08 20:11:46+00:00
+2026-12-18 20:11:46,022 - INFO -   -> Found notice: Title='TENDER INVITATION', Link='https://aust.edu/notice/3484', Date='2026-11-08 20:11:46+00:00', GUID='https://aust.edu/notice/3484'
+2026-12-18 20:11:46,022 - INFO -   Assembled date string: 'Nov 08 2026' for title 'Revised Schedule of Semester Carryover/Clearance/Improvement...'
+2026-12-18 20:11:46,022 - INFO -     Successfully parsed date with local BD time: 2026-11-07 20:11:46+00:00
+2026-12-18 20:11:46,022 - INFO -   -> Found notice: Title='Revised Schedule of Semester Carryover/Clearance/Improvement...', Link='https://aust.edu/notice/3482', Date='2026-11-07 20:11:46+00:00', GUID='https://aust.edu/notice/3482'
+2026-12-18 20:11:46,022 - INFO -   Assembled date string: 'Nov 05 2026' for title 'The University will remain closed on 07 November (Saturday)...'
+2026-12-18 20:11:46,022 - INFO -     Successfully parsed date with local BD time: 2026-11-04 20:11:46+00:00
+2026-12-18 20:11:46,022 - INFO -   -> Found notice: Title='The University will remain closed on 07 November (Saturday)...', Link='https://aust.edu/notice/3481', Date='2026-11-04 20:11:46+00:00', GUID='https://aust.edu/notice/3481'
+2026-12-18 20:11:46,023 - INFO -   Assembled date string: 'Nov 04 2026' for title 'Graduate Notification: Bachelor of Science in Electrical and...'
+2026-12-18 20:11:46,023 - INFO -     Successfully parsed date with local BD time: 2026-11-03 20:11:46+00:00
+2026-12-18 20:11:46,023 - INFO -   -> Found notice: Title='Graduate Notification: Bachelor of Science in Electrical and...', Link='https://aust.edu/notice/3490', Date='2026-11-03 20:11:46+00:00', GUID='https://aust.edu/notice/3490'
+2026-12-18 20:11:46,023 - INFO -   Assembled date string: 'Nov 04 2026' for title 'Notification: Tuition Award (RA Quota)'
+2026-12-18 20:11:46,023 - INFO -     Successfully parsed date with local BD time: 2026-11-03 20:11:46+00:00
+2026-12-18 20:11:46,023 - INFO -   -> Found notice: Title='Notification: Tuition Award (RA Quota)', Link='https://aust.edu/notice/3479', Date='2026-11-03 20:11:46+00:00', GUID='https://aust.edu/notice/3479'
+2026-12-18 20:11:46,023 - INFO -   Assembled date string: 'Nov 04 2026' for title 'Notification: Tuition Award (FF Quota)'
+2026-12-18 20:11:46,023 - INFO -     Successfully parsed date with local BD time: 2026-11-03 20:11:46+00:00
+2026-12-18 20:11:46,023 - INFO -   -> Found notice: Title='Notification: Tuition Award (FF Quota)', Link='https://aust.edu/notice/3478', Date='2026-11-03 20:11:46+00:00', GUID='https://aust.edu/notice/3478'
+2026-12-18 20:11:46,024 - INFO -   Assembled date string: 'Nov 02 2026' for title 'NOTICE FOR THE 13th CONVOCATION 2026'
+2026-12-18 20:11:46,024 - INFO -     Successfully parsed date with local BD time: 2026-11-01 20:11:46+00:00
+2026-12-18 20:11:46,024 - INFO -   -> Found notice: Title='NOTICE FOR THE 13th CONVOCATION 2026', Link='https://aust.edu/notice/3474', Date='2026-11-01 20:11:46+00:00', GUID='https://aust.edu/notice/3474'
+2026-12-18 20:11:46,024 - INFO -   Assembled date string: 'Nov 02 2026' for title 'TENDER INVITATION'
+2026-12-18 20:11:46,024 - INFO -     Successfully parsed date with local BD time: 2026-11-01 20:11:46+00:00
+2026-12-18 20:11:46,024 - INFO -   -> Found notice: Title='TENDER INVITATION', Link='https://aust.edu/notice/3473', Date='2026-11-01 20:11:46+00:00', GUID='https://aust.edu/notice/3473'
+2026-12-18 20:11:46,024 - INFO -   Assembled date string: 'Nov 01 2026' for title 'Research Assistant (RA) Opportunity'
+2026-12-18 20:11:46,024 - INFO -     Successfully parsed date with local BD time: 2026-10-31 20:11:46+00:00
+2026-12-18 20:11:46,024 - INFO -   -> Found notice: Title='Research Assistant (RA) Opportunity', Link='https://aust.edu/notice/3472', Date='2026-10-31 20:11:46+00:00', GUID='https://aust.edu/notice/3472'
+2026-12-18 20:11:46,024 - INFO -   Assembled date string: 'Oct 29 2026' for title 'Graduate Notification: Bachelor of Business Administration,...'
+2026-12-18 20:11:46,025 - INFO -     Successfully parsed date with local BD time: 2026-10-28 20:11:46+00:00
+2026-12-18 20:11:46,025 - INFO -   -> Found notice: Title='Graduate Notification: Bachelor of Business Administration,...', Link='https://aust.edu/notice/3468', Date='2026-10-28 20:11:46+00:00', GUID='https://aust.edu/notice/3468'
+2026-12-18 20:11:46,025 - INFO -   Assembled date string: 'Oct 26 2026' for title 'Notification: Tuition Award (FFTA/HFTA)'
+2026-12-18 20:11:46,025 - INFO -     Successfully parsed date with local BD time: 2026-10-25 20:11:46+00:00
+2026-12-18 20:11:46,025 - INFO -   -> Found notice: Title='Notification: Tuition Award (FFTA/HFTA)', Link='https://aust.edu/notice/3464', Date='2026-10-25 20:11:46+00:00', GUID='https://aust.edu/notice/3464'
+2026-12-18 20:11:46,025 - INFO -   Assembled date string: 'Oct 20 2026' for title 'Notification: Rescheduling of Examinations Scheduled for 25...'
+2026-12-18 20:11:46,025 - INFO -     Successfully parsed date with local BD time: 2026-10-19 20:11:46+00:00
+2026-12-18 20:11:46,025 - INFO -   -> Found notice: Title='Notification: Rescheduling of Examinations Scheduled for 25...', Link='https://aust.edu/notice/3462', Date='2026-10-19 20:11:46+00:00', GUID='https://aust.edu/notice/3462'
+2026-12-18 20:11:46,025 - INFO -   Assembled date string: 'Oct 19 2026' for title 'Notification regarding 13th Convocation'
+2026-12-18 20:11:46,025 - INFO -     Successfully parsed date with local BD time: 2026-10-18 20:11:46+00:00
+2026-12-18 20:11:46,025 - INFO -   -> Found notice: Title='Notification regarding 13th Convocation', Link='https://aust.edu/notice/3461', Date='2026-10-18 20:11:46+00:00', GUID='https://aust.edu/notice/3461'
+2026-12-18 20:11:46,025 - INFO -   Assembled date string: 'Oct 15 2026' for title 'বিজ্ঞপ্তি - আহ্ছানউল্লা বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় আগ...'
+2026-12-18 20:11:46,025 - INFO -     Successfully parsed date with local BD time: 2026-10-14 20:11:46+00:00
+2026-12-18 20:11:46,025 - INFO -   -> Found notice: Title='বিজ্ঞপ্তি - আহ্ছানউল্লা বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় আগ...', Link='https://aust.edu/notice/3458', Date='2026-10-14 20:11:46+00:00', GUID='https://aust.edu/notice/3458'
+2026-12-18 20:11:46,026 - INFO -   Assembled date string: 'Oct 15 2026' for title 'Graduate Notification: Bachelor of Science in Mechanical Eng...'
+2026-12-18 20:11:46,026 - INFO -     Successfully parsed date with local BD time: 2026-10-14 20:11:46+00:00
+2026-12-18 20:11:46,026 - INFO -   -> Found notice: Title='Graduate Notification: Bachelor of Science in Mechanical Eng...', Link='https://aust.edu/notice/3457', Date='2026-10-14 20:11:46+00:00', GUID='https://aust.edu/notice/3457'
+2026-12-18 20:11:46,026 - INFO -   Assembled date string: 'Oct 11 2026' for title 'Notification (Durga Puja)'
+2026-12-18 20:11:46,026 - INFO -     Successfully parsed date with local BD time: 2026-10-10 20:11:46+00:00
+2026-12-18 20:11:46,026 - INFO -   -> Found notice: Title='Notification (Durga Puja)', Link='https://aust.edu/notice/3451', Date='2026-10-10 20:11:46+00:00', GUID='https://aust.edu/notice/3451'
+2026-12-18 20:11:46,026 - INFO - Finished parsing. Extracted 36 valid notices.
+2026-12-18 20:11:46,027 - INFO - Loading existing GUIDs from feed.xml...
+2026-12-18 20:11:46,027 - INFO - Loaded 50 existing GUIDs.
+2026-12-18 20:11:46,027 - INFO - No new notices found based on GUID comparison with the existing feed.
+2026-12-18 20:11:46,027 - INFO - RSS feed generation skipped.
+2026-12-18 20:11:46,027 - INFO - Process finished. Duration: 0:00:01.557012
