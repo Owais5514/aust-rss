@@ -7,9 +7,23 @@
     <description>Latest notices from the Ahsanullah University of Science and Technology notice board.</description>
     <language>en-US</language>
     <copyright>Ahsanullah University of Science and Technology</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 14:42:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:52:37 +0000</lastBuildDate>
     <generator>Python RSS Generator Script</generator>
-    <version>1.0.20261217.144228</version>
+    <version>1.0.20261220.135237</version>
+    <item>
+      <title>সমাবর্তনে অংশগ্রহণকারীদের জন্য জরুরী বিজ্ঞপ্তি (নির্দেশমালা)</title>
+      <link>https://aust.edu/notice/3542</link>
+      <description>....Read More</description>
+      <pubDate>Sun, 20 Dec 2026 13:52:37 +0000</pubDate>
+      <guid isPermaLink="true">https://aust.edu/notice/3542</guid>
+    </item>
+    <item>
+      <title>List of Awarded Projects under AUST Student Research Grant (...</title>
+      <link>https://aust.edu/notice/3540</link>
+      <description>This is to notify all concerned students...Read More</description>
+      <pubDate>Sun, 20 Dec 2026 13:52:37 +0000</pubDate>
+      <guid isPermaLink="true">https://aust.edu/notice/3540</guid>
+    </item>
     <item>
       <title>Notice regarding suspension of academic activities</title>
       <link>https://aust.edu/notice/3536</link>
@@ -345,20 +359,6 @@
       <description>....Read More</description>
       <pubDate>Thu, 15 Oct 2026 17:08:12 +0000</pubDate>
       <guid isPermaLink="true">https://aust.edu/notice/3458</guid>
-    </item>
-    <item>
-      <title>Graduate Notification: Bachelor of Science in Mechanical Eng...</title>
-      <link>https://aust.edu/notice/3457</link>
-      <description>In continuation of the notification no. ...Read More</description>
-      <pubDate>Thu, 15 Oct 2026 17:08:12 +0000</pubDate>
-      <guid isPermaLink="true">https://aust.edu/notice/3457</guid>
-    </item>
-    <item>
-      <title>Notification (Durga Puja)</title>
-      <link>https://aust.edu/notice/3451</link>
-      <description>It is hereby notified for information of...Read More</description>
-      <pubDate>Sun, 11 Oct 2026 17:08:12 +0000</pubDate>
-      <guid isPermaLink="true">https://aust.edu/notice/3451</guid>
     </item>
   </channel>
 </rss>
