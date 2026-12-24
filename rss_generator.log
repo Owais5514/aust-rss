@@ -199367,3 +199367,15 @@
 2026-12-24 03:52:05,186 - INFO - No new notices found based on GUID comparison with the existing feed.
 2026-12-24 03:52:05,186 - INFO - RSS feed generation skipped.
 2026-12-24 03:52:05,186 - INFO - Process finished. Duration: 0:00:01.468475
+2026-12-24 15:10:51,252 - INFO - Starting AUST notice scraping process...
+2026-12-24 15:10:51,252 - INFO - Local time: 2026-12-24 15:10:51  (Timezone Offset: UTC+06:00)
+2026-12-24 15:10:51,252 - INFO - Fetching notices from https://aust.edu/notice
+2026-12-24 15:10:52,684 - INFO - Successfully fetched page. Status code: 200
+2026-12-24 15:10:52,684 - INFO - Parsing HTML content using lxml...
+2026-12-24 15:10:52,685 - INFO - Looking for notice elements using selector: 'div.card-info'
+2026-12-24 15:10:52,710 - ERROR - No notice elements found using selector 'div.card-info'.
+2026-12-24 15:10:52,711 - INFO - Loading existing GUIDs from feed.xml...
+2026-12-24 15:10:52,712 - INFO - Loaded 50 existing GUIDs.
+2026-12-24 15:10:52,712 - INFO - No notices were fetched from the source URL.
+2026-12-24 15:10:52,712 - INFO - RSS feed generation skipped.
+2026-12-24 15:10:52,713 - INFO - Process finished. Duration: 0:00:01.460618
