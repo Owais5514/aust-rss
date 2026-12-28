@@ -7,9 +7,16 @@
     <description>Latest notices from the Ahsanullah University of Science and Technology notice board.</description>
     <language>en-US</language>
     <copyright>Ahsanullah University of Science and Technology</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 15:17:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:15:37 +0000</lastBuildDate>
     <generator>Python RSS Generator Script</generator>
-    <version>1.0.20261223.151747</version>
+    <version>1.0.20261228.181537</version>
+    <item>
+      <title>Call for Research Proposal for AUST Student Research Grant (...</title>
+      <link>https://aust.edu/notice/3549</link>
+      <description>In order to facilitate the research acti...Read More</description>
+      <pubDate>Sun, 27 Dec 2026 18:15:37 +0000</pubDate>
+      <guid isPermaLink="true">https://aust.edu/notice/3549</guid>
+    </item>
     <item>
       <title>The University will remain closed on 25 December (Friday) 20...</title>
       <link>https://aust.edu/notice/3547</link>
@@ -352,13 +359,6 @@
       <description>In continuation of the notification no. ...Read More</description>
       <pubDate>Thu, 29 Oct 2026 14:42:51 +0000</pubDate>
       <guid isPermaLink="true">https://www.aust.edu/notice/3468</guid>
-    </item>
-    <item>
-      <title>Notification: Tuition Award (FFTA/HFTA)</title>
-      <link>https://aust.edu/notice/3464</link>
-      <description>It is hereby notified for information of...Read More</description>
-      <pubDate>Mon, 26 Oct 2026 17:08:12 +0000</pubDate>
-      <guid isPermaLink="true">https://aust.edu/notice/3464</guid>
     </item>
   </channel>
 </rss>
