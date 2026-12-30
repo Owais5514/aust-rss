@@ -7,9 +7,16 @@
     <description>Latest notices from the Ahsanullah University of Science and Technology notice board.</description>
     <language>en-US</language>
     <copyright>Ahsanullah University of Science and Technology</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 16:01:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:38:38 +0000</lastBuildDate>
     <generator>Python RSS Generator Script</generator>
-    <version>1.0.20261229.160144</version>
+    <version>1.0.20261230.153838</version>
+    <item>
+      <title>CORRIGENDUM OF TENDER NOTICE</title>
+      <link>https://aust.edu/notice/3554</link>
+      <description>....Read More</description>
+      <pubDate>Wed, 30 Dec 2026 15:38:38 +0000</pubDate>
+      <guid isPermaLink="true">https://aust.edu/notice/3554</guid>
+    </item>
     <item>
       <title>Notification - Distressed Students' Welfare Fund (DSWF)</title>
       <link>https://aust.edu/notice/3553</link>
@@ -352,13 +359,6 @@
       <description>Applications are invited for 01 Part-Tim...Read More</description>
       <pubDate>Sun, 01 Nov 2026 14:34:23 +0000</pubDate>
       <guid isPermaLink="true">https://www.aust.edu/notice/3472</guid>
-    </item>
-    <item>
-      <title>Graduate Notification: Bachelor of Business Administration,...</title>
-      <link>https://aust.edu/notice/3468</link>
-      <description>In continuation of the notification no. ...Read More</description>
-      <pubDate>Thu, 29 Oct 2026 17:08:12 +0000</pubDate>
-      <guid isPermaLink="true">https://aust.edu/notice/3468</guid>
     </item>
   </channel>
 </rss>
